@@ -25,7 +25,7 @@ I build LLM-powered applications and backend systems, from RAG pipelines and Fas
 | Project | What it is | Stack |
 |---|---|---|
 | **Jobbed** | Private job-application tracker with a status dashboard, file uploads, and AI-drafted recruiter messages | Supabase (RLS, storage), LLM API (Groq) |
-| **FreeBlock** (capstone) | Backend for a campus availability-matching app serving 40–50 users, built with Supabase Edge Functions | Supabase, PostgreSQL, React Native, Expo |
+| **FreeBlock** (capstone) · [live app](https://freeblock.org) | Backend for a campus availability-matching app serving 40–50 users, built with Supabase Edge Functions | Supabase, PostgreSQL, React Native, Expo |
 | **SurveySays** | Survey web app deployed to AWS EC2 behind Nginx on a custom domain, with secrets in environment variables | ASP.NET Core, PostgreSQL, AWS EC2, Nginx |
 | **Spreadsheet-MVC** | Spreadsheet app with real-time formula evaluation using a dependency graph, unit tested with MS Test | C#, MVC, MS Test |
 | [**Lumify**](https://github.com/Anshi2208/Lumify) · [live demo](https://anshi2208.github.io/Lumify/) | Fullscreen, teleprompter-style infinite scrolling text display | JavaScript, HTML, CSS |
