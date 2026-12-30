@@ -16,7 +16,7 @@ I build LLM-powered applications and backend systems, from RAG pipelines and Fas
 **Software Engineering Intern · Paytm** (Noida, India · Jun–Aug 2026)
 - Load tested a client-facing WhatsApp chatbot service at up to **20,000 TPS** and monitored it in **Grafana**, confirming stable operation with no bottlenecks
 - Tested features across 8 chatbot categories and contributed backend functionality and service integrations
-- Shipped work across 35+ daily sprints in an Agile team (stand-ups, sprint planning, design discussions)
+- Took part in 35+ daily stand-ups on an Agile team, along with sprint planning and design discussions
 
 ---
 
@@ -24,13 +24,13 @@ I build LLM-powered applications and backend systems, from RAG pipelines and Fas
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Jobbed** | Private job-application tracker with a status dashboard, file uploads, and AI-drafted recruiter messages | Supabase (RLS, storage), LLM API (Groq) |
-| **FreeBlock** (capstone) · [live app](https://freeblock.org) | Backend for a campus availability-matching app serving 40–50 users, built with Supabase Edge Functions | Supabase, PostgreSQL, React Native, Expo |
-| **SurveySays** | Survey web app deployed to AWS EC2 behind Nginx on a custom domain, with secrets in environment variables | ASP.NET Core, PostgreSQL, AWS EC2, Nginx |
-| **Spreadsheet-MVC** | Spreadsheet app with real-time formula evaluation using a dependency graph, unit tested with MS Test | C#, MVC, MS Test |
-| [**Lumify**](https://github.com/Anshi2208/Lumify) · [live demo](https://anshi2208.github.io/Lumify/) | Fullscreen, teleprompter-style infinite scrolling text display | JavaScript, HTML, CSS |
-| **PixelSpriteEditor** | Pixel sprite editor with drawing tools, undo/redo, onion-skin overlays, playback, and JSON save/load | C++, Qt, MVC |
-| **SimonGame** | Simon memory game with a "Color Frenzy" difficulty mode | C++, Qt, MVC |
+| [**FreeBlock**](https://github.com/Anshi2208/FreeBlock) (team capstone) · [website](https://freeblock.org) | Social app that helps University of Utah students turn free time into plans. I led the backend and built the campus events pipeline, with scheduled scraping and LLM categorization. Tested with 40 users, 15 of them in recurring sessions. | Supabase Edge Functions, PostgreSQL, Ollama, React Native, Expo |
+| [**SurveySays**](https://github.com/Anshi2208/SurveySays) (team of two) | Survey game app with live voting, AI answer categorization with admin review, and a demographic analytics dashboard. Deployed to AWS EC2 behind Nginx with HTTPS. | ASP.NET Core, SignalR, PostgreSQL, Groq, AWS EC2 |
+| [**Jobbed**](https://github.com/Anshi2208/Jobbed-) | Private job-application tracker with a status dashboard, file uploads, and AI-drafted recruiter messages | JavaScript, Node.js, Supabase (RLS, storage), Groq |
+| [**Spreadsheet-MVC**](https://github.com/Anshi2208/Spreadsheet-MVC) (group project) | Spreadsheet app with real-time formula evaluation using a dependency graph, unit tested with MS Test | C#, MVC, MS Test |
+| [**PixelSpriteEditor**](https://github.com/Anshi2208/PixelSpriteEditor) (group project) | Pixel sprite editor with drawing tools, undo/redo, onion-skin overlays, playback, and JSON save/load | C++, Qt, MVC |
+| [**SimonGame**](https://github.com/Anshi2208/SimonGame) (group project) | Simon memory game with a "Color Frenzy" difficulty mode | C++, Qt, MVC |
+| [**Lumify**](https://github.com/Anshi2208/Lumify) · [live demo](https://anshi2208.github.io/Lumify/) | Fullscreen scrolling text display for messages and signs, with a glowing marquee style | JavaScript, HTML, CSS |
 | **Intermountain Health Analytics Hackathon** | Backend that generates clinician SOAP notes as JSON; demoed a working prototype | Backend, JSON |
 
 ---
